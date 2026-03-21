@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Web para Barbería | DiSo Web Studio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <img src="logo.png" class="nav-logo" alt="Logo barbería">
+
+            <button class="menu-toggle" aria-label="Abrir menú">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#sobre-nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#pre-reserva">Pre-reserva</a></li>
+                <li><a href="#ubicacion">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <img src="logo.png" class="hero-logo" alt="Logo barbería">
+                <p class="hero-subtitle">Barbería premium. Precisión en cada detalle.</p>
+
+                <p style="max-width:700px; margin:0 auto 18px auto; color:rgba(255,255,255,0.88); font-size:14px; line-height:1.7;">
+                    Este sitio es un ejemplo de página web profesional para barberías.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn hero-btn" target="_blank" rel="noopener noreferrer">
+                        Quiero una página como esta
+                    </a>
+
+                    <a href="#servicios" class="secondary-btn">
+                        Ver servicios
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-nosotros" class="reveal">
+            <h2>Sobre Nosotros</h2>
+            <p class="about-text">
+                En Elite Barber combinamos técnica, estilo y atención al detalle para ofrecer una experiencia de barbería moderna.
+                Nuestro enfoque está en cortes limpios, fades precisos, diseño de barba y una atención que haga que cada visita
+                se sienta premium.
+            </p>
+        </section>
+
+        <section id="servicios" class="reveal">
+            <h2>Servicios Premium</h2>
+
+            <div class="services-container premium-services">
+                <div class="service-card premium-card">
+                    <h3>Corte Signature</h3>
+                    <p>Corte personalizado con acabado limpio y presencia premium.</p>
+                    <span>$280</span>
+                </div>
+
+                <div class="service-card premium-card">
+                    <h3>Skin Fade</h3>
+                    <p>Fade moderno con precisión y transición impecable.</p>
+                    <span>$320</span>
+                </div>
+
+                <div class="service-card premium-card">
+                    <h3>Diseño de Barba</h3>
+                    <p>Perfilado y definición profesional para una barba más limpia.</p>
+                    <span>$180</span>
+                </div>
+
+                <div class="service-card premium-card">
+                    <h3>Grooming Completo</h3>
+                    <p>Corte + barba para una experiencia de cuidado completa.</p>
+                    <span>$420</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="reveal">
+            <h2>Productos que usamos</h2>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="image1.jpg" alt="Pomada para cabello" loading="lazy">
+                    <h3>Pomada Matte</h3>
+                    <p>Acabado natural y fijación firme para un look limpio durante todo el día.</p>
+                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
+                        Solicitar página
+                    </a>
+                </div>
+
+                <div class="product-card">
+                    <img src="image2.jpg" alt="Aceite para barba" loading="lazy">
+                    <h3>Aceite para Barba</h3>
+                    <p>Hidratación y control para una barba más definida y con mejor apariencia.</p>
+                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
+                        Solicitar página
+                    </a>
+                </div>
+
+                <div class="product-card">
+                    <img src="image1.jpg" alt="Shampoo profesional" loading="lazy">
+                    <h3>Shampoo Profesional</h3>
+                    <p>Limpieza profunda con sensación fresca para cabello y cuero cabelludo.</p>
+                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
+                        Solicitar página
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipo" class="reveal">
+            <h2>Nuestro Equipo</h2>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="image2.jpg" alt="Barbero especialista en fades" loading="lazy">
+                    <h3>Carlos</h3>
+                    <p>Especialista en fades</p>
+                </div>
+
+                <div class="team-card">
+                    <img src="image1.jpg" alt="Barbero de cortes clásicos" loading="lazy">
+                    <h3>Luis</h3>
+                    <p>Cortes clásicos</p>
+                </div>
+
+                <div class="team-card">
+                    <img src="image2.jpg" alt="Barbero experto en barba" loading="lazy">
+                    <h3>Miguel</h3>
+                    <p>Experto en barba</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="reveal">
+            <h2>Lo que dicen nuestros clientes</h2>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card dark-card">
+                    <p class="stars">★★★★★</p>
+                    <p>El mejor fade que me han hecho en la ciudad. Atención impecable.</p>
+                    <span>— Carlos M.</span>
+                </div>
+
+                <div class="testimonial-card dark-card">
+                    <p class="stars">★★★★★</p>
+                    <p>Gran servicio, puntualidad y muy buen detalle en cada corte.</p>
+                    <span>— Diego R.</span>
+                </div>
+
+                <div class="testimonial-card dark-card">
+                    <p class="stars">★★★★★</p>
+                    <p>Se nota la calidad desde que entras. Muy buena experiencia.</p>
+                    <span>— Alex G.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="reveal">
+            <h2>Galería</h2>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="image1.jpg" alt="Interior de barbería" loading="lazy">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image2.jpg" alt="Trabajo de barbería" loading="lazy">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image1.jpg" alt="Interior de barbería" loading="lazy">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image2.jpg" alt="Trabajo de barbería" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="reveal">
+            <h2>Preguntas Frecuentes</h2>
+
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>¿Trabajan con cita?</h3>
+                    <p>Sí. Te recomendamos agendar por WhatsApp para darte una mejor atención.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>¿Cuánto dura un corte?</h3>
+                    <p>La mayoría de los servicios toman entre 35 y 50 minutos, dependiendo del estilo.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>¿También hacen barba?</h3>
+                    <p>Sí, contamos con perfilado y diseño de barba profesional.</p>
+                </div>
+
+                <div class="faq-card">
+                    <h3>¿Aceptan pagos con tarjeta?</h3>
+                    <p>Sí, aceptamos efectivo, transferencia y pago con tarjeta.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="pre-reserva" class="reveal">
+            <h2>Antes de tu cita</h2>
+            <p class="preconsulta-text">
+                Comparte tu estilo de barbería ideal y tus preferencias para que podamos mostrarte cómo se vería una página como esta para tu negocio.
+            </p>
+
+            <div class="preconsulta-card">
+                <form id="preconsulta-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="text" id="telefono" name="telefono" placeholder="Tu número de contacto">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="servicio">Servicio principal o enfoque</label>
+                        <select id="servicio" name="servicio">
+                            <option value="">Selecciona una opción</option>
+                            <option>Barbería clásica</option>
+                            <option>Barbería premium</option>
+                            <option>Fades y cortes modernos</option>
+                            <option>Barba y grooming</option>
+                            <option>Barbería completa</option>
+                        </select>
+                    </div>
+
+                    <div class="triage-group">
+                        <p class="triage-title">Estilo de imagen que buscas</p>
+
+                        <div class="triage-options">
+                            <label class="triage-option">
+                                <input type="radio" name="estilo" value="Clásico">
+                                <span>Clásico</span>
+                            </label>
+
+                            <label class="triage-option">
+                                <input type="radio" name="estilo" value="Moderno">
+                                <span>Moderno</span>
+                            </label>
+
+                            <label class="triage-option">
+                                <input type="radio" name="estilo" value="Premium">
+                                <span>Premium</span>
+                            </label>
+
+                            <label class="triage-option">
+                                <input type="radio" name="estilo" value="Aún no lo sé">
+                                <span>Aún no lo sé</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="dia">Día preferido para iniciar</label>
+                            <input type="text" id="dia" name="dia" placeholder="Ej. Hoy, mañana, esta semana">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="turno">Horario de contacto</label>
+                            <select id="turno" name="turno">
+                                <option value="">Selecciona una opción</option>
+                                <option>Mañana</option>
+                                <option>Tarde</option>
+                                <option>Noche</option>
+                                <option>Indistinto</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="detalle">Detalles adicionales</label>
+                        <textarea id="detalle" name="detalle" rows="4" placeholder="Cuéntanos sobre tu barbería, estilo, servicios o idea que tienes en mente"></textarea>
+                    </div>
+
+                    <button type="submit" class="whatsapp-btn form-btn">
+                        Solicitar página por WhatsApp
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="reveal">
+            <h2>Ubicación</h2>
+            <p>Av. Reforma 123</p>
+            <p>Ciudad de México</p>
+            <p>Lunes a Sábado · 10:00 AM – 8:00 PM</p>
+
+            <div class="contact-buttons">
+                <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20barber%C3%ADa" class="call-btn" target="_blank" rel="noopener noreferrer">
+                    Pedir información
+                </a>
+
+                <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                    Quiero una página como esta
+                </a>
+            </div>
+
+            <iframe
+                src="https://www.google.com/maps?q=Mexico+City&output=embed"
+                width="100%"
+                height="320"
+                style="border:0; border-radius:12px;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+
+        <section id="final-cta" class="reveal">
+            <h2>¿Quieres una página así para tu barbería?</h2>
+            <p>Te ayudamos a tener una web premium que haga ver mejor tu negocio y atraiga más clientes.</p>
+            <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                Solicitar página
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>Demo Barbería</h3>
+                <p>Ejemplo de diseño web para barberías.</p>
+            </div>
+
+            <div>
+                <h4>Horario</h4>
+                <p>Lunes a Sábado</p>
+                <p>10:00 AM – 8:00 PM</p>
+            </div>
+
+            <div>
+                <h4>Contacto</h4>
+                <p>DiSo Web Studio</p>
+                <p>Ciudad de México</p>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Demo web para barberías · DiSo Web Studio</p>
+    </footer>
+
+    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp">
+        💬
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
