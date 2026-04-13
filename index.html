@@ -1,375 +1,510 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Demo Web para Barbería | DiSo Web Studio</title>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE LEGACY — El Ritual del Caballero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <img src="logo.png" class="nav-logo" alt="Logo barbería">
+  <!-- CURSOR -->
+  <div id="cur-dot"></div>
+  <div id="cur-ring"></div>
 
-            <button class="menu-toggle" aria-label="Abrir menú">
-                ☰
-            </button>
+  <!-- HOVER IMAGE (para lista de servicios) -->
+  <div id="hover-img-wrap">
+    <img id="hover-img" src="" alt="">
+  </div>
 
-            <ul class="nav-links">
-                <li><a href="#sobre-nosotros">Nosotros</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#equipo">Equipo</a></li>
-                <li><a href="#galeria">Galería</a></li>
-                <li><a href="#pre-reserva">Pre-reserva</a></li>
-                <li><a href="#ubicacion">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#maestros" class="nav-link">Los Maestros</a>
+      </div>
+      <a href="#" class="nav-brand">
+        <span class="brand-the">The</span>
+        <span class="brand-main">Legacy</span>
+      </a>
+      <div class="nav-right">
+        <a href="#filosofia" class="nav-link">Filosofía</a>
+        <a href="#reservar" class="nav-link nav-reservar">Reservar cita</a>
+      </div>
+      <button class="nav-burger" id="navBurger">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
 
-    <main>
-        <section id="hero">
-            <div class="hero-content">
-                <img src="logo.png" class="hero-logo" alt="Logo barbería">
-                <p class="hero-subtitle">Barbería premium. Precisión en cada detalle.</p>
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#servicios" class="mm-link">Servicios</a>
+    <a href="#maestros" class="mm-link">Los Maestros</a>
+    <a href="#filosofia" class="mm-link">Filosofía</a>
+    <a href="#reservar" class="mm-link">Reservar</a>
+  </div>
 
-                <p style="max-width:700px; margin:0 auto 18px auto; color:rgba(255,255,255,0.88); font-size:14px; line-height:1.7;">
-                    Este sitio es un ejemplo de página web profesional para barberías.
-                </p>
+  <main>
 
-                <div class="hero-actions">
-                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn hero-btn" target="_blank" rel="noopener noreferrer">
-                        Quiero una página como esta
-                    </a>
+    <!-- ══ HERO ══ -->
+    <section class="hero" id="hero">
 
-                    <a href="#servicios" class="secondary-btn">
-                        Ver servicios
-                    </a>
-                </div>
+      <!-- Texto izquierda -->
+      <div class="hero-left">
+        <div class="hero-eyebrow fade-el" style="--d:.3s">
+          <span class="eyebrow-dash"></span>
+          Est. 2009 · Polanco, Ciudad de México
+        </div>
+        <h1 class="hero-title fade-el" style="--d:.6s">
+          El Ritual<br>del<br><em>Caballero.</em>
+        </h1>
+        <div class="hero-meta fade-el" style="--d:1s">
+          <p class="hero-desc">
+            Cada corte es una declaración.<br>
+            Cada visita, una ceremonia.
+          </p>
+          <a href="#reservar" class="btn-serif-link" style="margin-top:36px;display:inline-block;">
+            Reservar cita privada
+          </a>
+        </div>
+        <div class="hero-scroll-hint fade-el" style="--d:1.4s">
+          <div class="hs-line"></div>
+          <span>Descender</span>
+        </div>
+      </div>
+
+      <!-- Imagen derecha (60%) -->
+      <div class="hero-right fade-el" style="--d:.4s">
+        <div class="hero-img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&q=85&auto=format&fit=crop&crop=top"
+            alt="The Legacy Barbería"
+            class="hero-img"
+          >
+          <!-- Etiqueta flotante sobre la imagen -->
+          <div class="hero-img-label">
+            <span class="hil-num">15+</span>
+            <span class="hil-text">años de<br>maestría</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ══ ANUNCIO / MARQUEE ══ -->
+    <div class="marquee-bar">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>Corte de Precisión</span>
+        <span class="mk">·</span>
+        <span>Barba Ritual</span>
+        <span class="mk">·</span>
+        <span>Hot Towel Shave</span>
+        <span class="mk">·</span>
+        <span>Whisky de Cortesía</span>
+        <span class="mk">·</span>
+        <span>Tratamientos Capilares</span>
+        <span class="mk">·</span>
+        <span>Experiencia Completa</span>
+        <span class="mk">·</span>
+        <span>Corte de Precisión</span>
+        <span class="mk">·</span>
+        <span>Barba Ritual</span>
+        <span class="mk">·</span>
+        <span>Hot Towel Shave</span>
+        <span class="mk">·</span>
+        <span>Whisky de Cortesía</span>
+        <span class="mk">·</span>
+        <span>Tratamientos Capilares</span>
+        <span class="mk">·</span>
+        <span>Experiencia Completa</span>
+        <span class="mk">·</span>
+      </div>
+    </div>
+
+    <!-- ══ INTRO EDITORIAL ══ -->
+    <section class="intro-editorial">
+      <div class="ie-inner reveal">
+        <div class="ie-left">
+          <div class="sec-eyebrow">Nuestra filosofía</div>
+          <h2 class="ie-title">No cortamos cabello.<br><em>Esculpimos presencia.</em></h2>
+        </div>
+        <div class="ie-right">
+          <p class="ie-text">
+            The Legacy nació de una convicción simple: que el hombre que cuida su imagen con precisión y atención al detalle se mueve diferente en el mundo. Nuestro espacio no es una barbería ordinaria. Es un estudio donde el tiempo se detiene.
+          </p>
+          <p class="ie-text" style="margin-top:20px;">
+            Cada maestro lleva consigo años de formación en las ciudades más exigentes del mundo. Cada herramienta ha sido elegida con el mismo rigor con el que elegimos a nuestros clientes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ SERVICIOS — Lista con hover image ══ -->
+    <section class="servicios" id="servicios">
+
+      <div class="servicios-header reveal">
+        <div class="sec-eyebrow">Lo que ofrecemos</div>
+        <h2 class="sec-title">Servicios</h2>
+      </div>
+
+      <div class="servicios-list">
+
+        <div class="svc-item reveal"
+          data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400&q=80&auto=format&fit=crop">
+          <div class="svc-inner">
+            <div class="svc-left">
+              <span class="svc-num">01</span>
+              <div class="svc-info">
+                <h3 class="svc-name">Corte Signature</h3>
+                <p class="svc-desc">Consulta personal · Lavado ritual · Corte de precisión · Acabado con navaja · 60 min</p>
+              </div>
             </div>
-        </section>
-
-        <section id="sobre-nosotros" class="reveal">
-            <h2>Sobre Nosotros</h2>
-            <p class="about-text">
-                En Elite Barber combinamos técnica, estilo y atención al detalle para ofrecer una experiencia de barbería moderna.
-                Nuestro enfoque está en cortes limpios, fades precisos, diseño de barba y una atención que haga que cada visita
-                se sienta premium.
-            </p>
-        </section>
-
-        <section id="servicios" class="reveal">
-            <h2>Servicios Premium</h2>
-
-            <div class="services-container premium-services">
-                <div class="service-card premium-card">
-                    <h3>Corte Signature</h3>
-                    <p>Corte personalizado con acabado limpio y presencia premium.</p>
-                    <span>$280</span>
-                </div>
-
-                <div class="service-card premium-card">
-                    <h3>Skin Fade</h3>
-                    <p>Fade moderno con precisión y transición impecable.</p>
-                    <span>$320</span>
-                </div>
-
-                <div class="service-card premium-card">
-                    <h3>Diseño de Barba</h3>
-                    <p>Perfilado y definición profesional para una barba más limpia.</p>
-                    <span>$180</span>
-                </div>
-
-                <div class="service-card premium-card">
-                    <h3>Grooming Completo</h3>
-                    <p>Corte + barba para una experiencia de cuidado completa.</p>
-                    <span>$420</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="productos" class="reveal">
-            <h2>Productos que usamos</h2>
-
-            <div class="products-grid">
-                <div class="product-card">
-                    <img src="image1.jpg" alt="Pomada para cabello" loading="lazy">
-                    <h3>Pomada Matte</h3>
-                    <p>Acabado natural y fijación firme para un look limpio durante todo el día.</p>
-                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
-                        Solicitar página
-                    </a>
-                </div>
-
-                <div class="product-card">
-                    <img src="image2.jpg" alt="Aceite para barba" loading="lazy">
-                    <h3>Aceite para Barba</h3>
-                    <p>Hidratación y control para una barba más definida y con mejor apariencia.</p>
-                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
-                        Solicitar página
-                    </a>
-                </div>
-
-                <div class="product-card">
-                    <img src="image1.jpg" alt="Shampoo profesional" loading="lazy">
-                    <h3>Shampoo Profesional</h3>
-                    <p>Limpieza profunda con sensación fresca para cabello y cuero cabelludo.</p>
-                    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn small-btn" target="_blank" rel="noopener noreferrer">
-                        Solicitar página
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section id="equipo" class="reveal">
-            <h2>Nuestro Equipo</h2>
-
-            <div class="team-grid">
-                <div class="team-card">
-                    <img src="image2.jpg" alt="Barbero especialista en fades" loading="lazy">
-                    <h3>Carlos</h3>
-                    <p>Especialista en fades</p>
-                </div>
-
-                <div class="team-card">
-                    <img src="image1.jpg" alt="Barbero de cortes clásicos" loading="lazy">
-                    <h3>Luis</h3>
-                    <p>Cortes clásicos</p>
-                </div>
-
-                <div class="team-card">
-                    <img src="image2.jpg" alt="Barbero experto en barba" loading="lazy">
-                    <h3>Miguel</h3>
-                    <p>Experto en barba</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="testimonios" class="reveal">
-            <h2>Lo que dicen nuestros clientes</h2>
-
-            <div class="testimonial-grid">
-                <div class="testimonial-card dark-card">
-                    <p class="stars">★★★★★</p>
-                    <p>El mejor fade que me han hecho en la ciudad. Atención impecable.</p>
-                    <span>— Carlos M.</span>
-                </div>
-
-                <div class="testimonial-card dark-card">
-                    <p class="stars">★★★★★</p>
-                    <p>Gran servicio, puntualidad y muy buen detalle en cada corte.</p>
-                    <span>— Diego R.</span>
-                </div>
-
-                <div class="testimonial-card dark-card">
-                    <p class="stars">★★★★★</p>
-                    <p>Se nota la calidad desde que entras. Muy buena experiencia.</p>
-                    <span>— Alex G.</span>
-                </div>
-            </div>
-        </section>
-
-        <section id="galeria" class="reveal">
-            <h2>Galería</h2>
-
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="image1.jpg" alt="Interior de barbería" loading="lazy">
-                </div>
-
-                <div class="gallery-item">
-                    <img src="image2.jpg" alt="Trabajo de barbería" loading="lazy">
-                </div>
-
-                <div class="gallery-item">
-                    <img src="image1.jpg" alt="Interior de barbería" loading="lazy">
-                </div>
-
-                <div class="gallery-item">
-                    <img src="image2.jpg" alt="Trabajo de barbería" loading="lazy">
-                </div>
-            </div>
-        </section>
-
-        <section id="faq" class="reveal">
-            <h2>Preguntas Frecuentes</h2>
-
-            <div class="faq-grid">
-                <div class="faq-card">
-                    <h3>¿Trabajan con cita?</h3>
-                    <p>Sí. Te recomendamos agendar por WhatsApp para darte una mejor atención.</p>
-                </div>
-
-                <div class="faq-card">
-                    <h3>¿Cuánto dura un corte?</h3>
-                    <p>La mayoría de los servicios toman entre 35 y 50 minutos, dependiendo del estilo.</p>
-                </div>
-
-                <div class="faq-card">
-                    <h3>¿También hacen barba?</h3>
-                    <p>Sí, contamos con perfilado y diseño de barba profesional.</p>
-                </div>
-
-                <div class="faq-card">
-                    <h3>¿Aceptan pagos con tarjeta?</h3>
-                    <p>Sí, aceptamos efectivo, transferencia y pago con tarjeta.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="pre-reserva" class="reveal">
-            <h2>Antes de tu cita</h2>
-            <p class="preconsulta-text">
-                Comparte tu estilo de barbería ideal y tus preferencias para que podamos mostrarte cómo se vería una página como esta para tu negocio.
-            </p>
-
-            <div class="preconsulta-card">
-                <form id="preconsulta-form">
-                    <div class="form-grid">
-                        <div class="form-group">
-                            <label for="nombre">Nombre</label>
-                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="telefono">Teléfono</label>
-                            <input type="text" id="telefono" name="telefono" placeholder="Tu número de contacto">
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="servicio">Servicio principal o enfoque</label>
-                        <select id="servicio" name="servicio">
-                            <option value="">Selecciona una opción</option>
-                            <option>Barbería clásica</option>
-                            <option>Barbería premium</option>
-                            <option>Fades y cortes modernos</option>
-                            <option>Barba y grooming</option>
-                            <option>Barbería completa</option>
-                        </select>
-                    </div>
-
-                    <div class="triage-group">
-                        <p class="triage-title">Estilo de imagen que buscas</p>
-
-                        <div class="triage-options">
-                            <label class="triage-option">
-                                <input type="radio" name="estilo" value="Clásico">
-                                <span>Clásico</span>
-                            </label>
-
-                            <label class="triage-option">
-                                <input type="radio" name="estilo" value="Moderno">
-                                <span>Moderno</span>
-                            </label>
-
-                            <label class="triage-option">
-                                <input type="radio" name="estilo" value="Premium">
-                                <span>Premium</span>
-                            </label>
-
-                            <label class="triage-option">
-                                <input type="radio" name="estilo" value="Aún no lo sé">
-                                <span>Aún no lo sé</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="form-grid">
-                        <div class="form-group">
-                            <label for="dia">Día preferido para iniciar</label>
-                            <input type="text" id="dia" name="dia" placeholder="Ej. Hoy, mañana, esta semana">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="turno">Horario de contacto</label>
-                            <select id="turno" name="turno">
-                                <option value="">Selecciona una opción</option>
-                                <option>Mañana</option>
-                                <option>Tarde</option>
-                                <option>Noche</option>
-                                <option>Indistinto</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="detalle">Detalles adicionales</label>
-                        <textarea id="detalle" name="detalle" rows="4" placeholder="Cuéntanos sobre tu barbería, estilo, servicios o idea que tienes en mente"></textarea>
-                    </div>
-
-                    <button type="submit" class="whatsapp-btn form-btn">
-                        Solicitar página por WhatsApp
-                    </button>
-                </form>
-            </div>
-        </section>
-
-        <section id="ubicacion" class="reveal">
-            <h2>Ubicación</h2>
-            <p>Av. Reforma 123</p>
-            <p>Ciudad de México</p>
-            <p>Lunes a Sábado · 10:00 AM – 8:00 PM</p>
-
-            <div class="contact-buttons">
-                <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20barber%C3%ADa" class="call-btn" target="_blank" rel="noopener noreferrer">
-                    Pedir información
-                </a>
-
-                <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-                    Quiero una página como esta
-                </a>
-            </div>
-
-            <iframe
-                src="https://www.google.com/maps?q=Mexico+City&output=embed"
-                width="100%"
-                height="320"
-                style="border:0; border-radius:12px;"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-        </section>
-
-        <section id="final-cta" class="reveal">
-            <h2>¿Quieres una página así para tu barbería?</h2>
-            <p>Te ayudamos a tener una web premium que haga ver mejor tu negocio y atraiga más clientes.</p>
-            <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
-                Solicitar página
-            </a>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-grid">
-            <div>
-                <h3>Demo Barbería</h3>
-                <p>Ejemplo de diseño web para barberías.</p>
-            </div>
-
-            <div>
-                <h4>Horario</h4>
-                <p>Lunes a Sábado</p>
-                <p>10:00 AM – 8:00 PM</p>
-            </div>
-
-            <div>
-                <h4>Contacto</h4>
-                <p>DiSo Web Studio</p>
-                <p>Ciudad de México</p>
-            </div>
+            <span class="svc-price">$850</span>
+          </div>
+          <div class="svc-line"></div>
         </div>
 
-        <p class="copyright">© 2026 Demo web para barberías · DiSo Web Studio</p>
-    </footer>
+        <div class="svc-item reveal"
+          data-img="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=400&q=80&auto=format&fit=crop">
+          <div class="svc-inner">
+            <div class="svc-left">
+              <span class="svc-num">02</span>
+              <div class="svc-info">
+                <h3 class="svc-name">Barba Ritual</h3>
+                <p class="svc-desc">Aceites esenciales · Navaja clásica · Masaje facial · Toalla caliente · 40 min</p>
+              </div>
+            </div>
+            <span class="svc-price">$550</span>
+          </div>
+          <div class="svc-line"></div>
+        </div>
 
-    <a href="https://wa.me/5215525051050?text=Hola,%20quiero%20una%20p%C3%A1gina%20web%20como%20este%20demo%20de%20barber%C3%ADa%20para%20mi%20negocio" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp">
-        💬
-    </a>
+        <div class="svc-item reveal"
+          data-img="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=400&q=80&auto=format&fit=crop">
+          <div class="svc-inner">
+            <div class="svc-left">
+              <span class="svc-num">03</span>
+              <div class="svc-info">
+                <h3 class="svc-name">Hot Towel Shave</h3>
+                <p class="svc-desc">El afeitado clásico inglés. Toalla caliente, crema de afeitar artesanal y navaja de filo. 50 min</p>
+              </div>
+            </div>
+            <span class="svc-price">$650</span>
+          </div>
+          <div class="svc-line"></div>
+        </div>
 
-    <script src="script.js"></script>
+        <div class="svc-item reveal"
+          data-img="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=400&q=80&auto=format&fit=crop">
+          <div class="svc-inner">
+            <div class="svc-left">
+              <span class="svc-num">04</span>
+              <div class="svc-info">
+                <h3 class="svc-name">Tratamientos Capilares</h3>
+                <p class="svc-desc">Keratina · Hidratación profunda · Anti-caída · Color. Protocolos a medida según diagnóstico</p>
+              </div>
+            </div>
+            <span class="svc-price">Desde $1,200</span>
+          </div>
+          <div class="svc-line"></div>
+        </div>
+
+        <div class="svc-item svc-item-featured reveal"
+          data-img="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=400&q=80&auto=format&fit=crop">
+          <div class="svc-inner">
+            <div class="svc-left">
+              <span class="svc-num">05</span>
+              <div class="svc-info">
+                <h3 class="svc-name">The Legacy Experience</h3>
+                <p class="svc-desc">La suma de nuestros rituales. Corte, barba, tratamiento y whisky de cortesía. La experiencia completa. 120 min</p>
+              </div>
+            </div>
+            <span class="svc-price">$1,600</span>
+          </div>
+          <div class="svc-line"></div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ══ EDITORIAL SPLIT ══ -->
+    <section class="split-section">
+      <div class="split-inner reveal">
+        <div class="split-img-col">
+          <div class="split-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=900&q=85&auto=format&fit=crop"
+              alt="The Legacy Interior"
+              class="split-img"
+            >
+            <div class="split-img-caption">The Legacy Studio · Polanco</div>
+          </div>
+        </div>
+        <div class="split-text-col">
+          <div class="sec-eyebrow">El espacio</div>
+          <h2 class="split-title">Un lugar donde<br>el tiempo<br><em>se detiene.</em></h2>
+          <p class="split-text">
+            Diseñado por el estudio de arquitectura Caso & Morales, nuestro espacio combina mármol negro, cuero inglés y madera de nogal para crear un ambiente que es, al mismo tiempo, íntimo y poderoso.
+          </p>
+          <p class="split-text" style="margin-top:20px">
+            Cada sillón es un trono. Cada herramienta, un instrumento de precisión. Cada visita, un momento para dejar el mundo afuera.
+          </p>
+          <a href="#reservar" class="btn-serif-link" style="margin-top:44px;display:inline-block;">
+            Reservar mi espacio →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MAESTROS ══ -->
+    <section class="maestros" id="maestros">
+      <div class="maestros-header reveal">
+        <div class="sec-eyebrow">Los artesanos</div>
+        <h2 class="sec-title">Los Maestros</h2>
+      </div>
+
+      <!-- Maestro 1 -->
+      <div class="maestro reveal">
+        <div class="maestro-img-col">
+          <div class="maestro-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop&grayscale"
+              class="maestro-img maestro-bw" alt="Alessandro De la Cruz"
+            >
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop"
+              class="maestro-img maestro-col" alt="Alessandro De la Cruz"
+            >
+          </div>
+        </div>
+        <div class="maestro-bio-col">
+          <div class="maestro-index">01</div>
+          <h3 class="maestro-name">Alessandro<br>De la Cruz</h3>
+          <div class="maestro-role">Master Barber · Fundador</div>
+          <div class="maestro-divider"></div>
+          <p class="maestro-bio">
+            Formado en las barberías más rigurosas de Londres y Milán, Alessandro regresó a México con una visión que pocos comprendían: que el oficio de barbero podía ser elevado a la categoría de arte. Quince años después, The Legacy es la prueba viviente de esa convicción.
+          </p>
+          <p class="maestro-bio" style="margin-top:18px">
+            Su técnica combina la tradición inglesa del afeitado clásico con la precisión italiana del corte de navaja. Cada movimiento es calculado. Cada línea, intencional.
+          </p>
+          <div class="maestro-stats">
+            <div class="mst-item">
+              <span class="mst-num">15</span>
+              <span class="mst-lbl">años</span>
+            </div>
+            <div class="mst-sep"></div>
+            <div class="mst-item">
+              <span class="mst-num">3</span>
+              <span class="mst-lbl">países de formación</span>
+            </div>
+            <div class="mst-sep"></div>
+            <div class="mst-item">
+              <span class="mst-num">#1</span>
+              <span class="mst-lbl">CDMX 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Maestro 2 -->
+      <div class="maestro maestro-reverse reveal">
+        <div class="maestro-bio-col">
+          <div class="maestro-index">02</div>
+          <h3 class="maestro-name">Rodrigo<br>Villanueva</h3>
+          <div class="maestro-role">Senior Barber · Especialista en Barba</div>
+          <div class="maestro-divider"></div>
+          <p class="maestro-bio">
+            Rodrigo es el guardián de la tradición del afeitado clásico en The Legacy. Su colección de navajas vintage —algunas con más de cien años de antigüedad— no son piezas de museo: son herramientas activas que usa a diario con una habilidad que pocos en el mundo pueden igualar.
+          </p>
+          <p class="maestro-bio" style="margin-top:18px">
+            Especializado en tratamientos de barba y diseño facial, Rodrigo trabaja con cada cliente para encontrar la forma que mejor defina su rostro y su carácter.
+          </p>
+          <div class="maestro-stats">
+            <div class="mst-item">
+              <span class="mst-num">10</span>
+              <span class="mst-lbl">años</span>
+            </div>
+            <div class="mst-sep"></div>
+            <div class="mst-item">
+              <span class="mst-num">200+</span>
+              <span class="mst-lbl">navajas en colección</span>
+            </div>
+          </div>
+        </div>
+        <div class="maestro-img-col">
+          <div class="maestro-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=700&q=85&auto=format&fit=crop&grayscale"
+              class="maestro-img maestro-bw" alt="Rodrigo Villanueva"
+            >
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=700&q=85&auto=format&fit=crop"
+              class="maestro-img maestro-col" alt="Rodrigo Villanueva"
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Maestro 3 -->
+      <div class="maestro reveal">
+        <div class="maestro-img-col">
+          <div class="maestro-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700&q=85&auto=format&fit=crop&grayscale"
+              class="maestro-img maestro-bw" alt="Daniel Morales"
+            >
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700&q=85&auto=format&fit=crop"
+              class="maestro-img maestro-col" alt="Daniel Morales"
+            >
+          </div>
+        </div>
+        <div class="maestro-bio-col">
+          <div class="maestro-index">03</div>
+          <h3 class="maestro-name">Daniel<br>Morales</h3>
+          <div class="maestro-role">Barber · Especialista en Color y Tratamientos</div>
+          <div class="maestro-divider"></div>
+          <p class="maestro-bio">
+            Daniel llegó a The Legacy tras años en los mejores salones de Barcelona y Nueva York. Su especialidad es la coloración masculina discreta: esos matices que nadie detecta conscientemente, pero que hacen que un hombre parezca diez años más joven y diez veces más seguro.
+          </p>
+          <p class="maestro-bio" style="margin-top:18px">
+            También es el maestro detrás de nuestros protocolos de tratamiento capilar, diseñados para devolver al cabello su estado óptimo sin comprometer la naturalidad.
+          </p>
+          <div class="maestro-stats">
+            <div class="mst-item">
+              <span class="mst-num">8</span>
+              <span class="mst-lbl">años</span>
+            </div>
+            <div class="mst-sep"></div>
+            <div class="mst-item">
+              <span class="mst-num">2</span>
+              <span class="mst-lbl">países de formación</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ══ FILOSOFIA / CITA ══ -->
+    <section class="filosofia" id="filosofia">
+      <div class="fil-inner reveal">
+        <div class="fil-num">—</div>
+        <blockquote class="fil-quote">
+          "Un hombre que cuida su presencia<br>
+          no lo hace por vanidad.<br>
+          <em>Lo hace por respeto.</em>"
+        </blockquote>
+        <cite class="fil-cite">Alessandro De la Cruz · Fundador, The Legacy</cite>
+      </div>
+    </section>
+
+    <!-- ══ RESERVAR ══ -->
+    <section class="reservar" id="reservar">
+      <div class="res-inner">
+        <div class="res-left reveal">
+          <div class="sec-eyebrow">Agenda tu visita</div>
+          <h2 class="res-title">Tu sillón<br>te espera.</h2>
+          <div class="res-contact">
+            <div class="rc-item">
+              <span class="rc-label">Dirección</span>
+              <span class="rc-val">Presidente Masaryk 123, Polanco</span>
+            </div>
+            <div class="rc-item">
+              <span class="rc-label">Horario</span>
+              <span class="rc-val">Lun – Sáb · 9:00 – 20:00</span>
+            </div>
+            <div class="rc-item">
+              <span class="rc-label">WhatsApp</span>
+              <span class="rc-val">+52 55 0000 0000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="res-right reveal">
+          <form class="res-form" id="resForm">
+            <div class="rf-heading">
+              <span class="rf-title">Solicitar cita</span>
+              <span class="rf-sub">Respuesta en menos de 2 horas</span>
+            </div>
+            <div class="rf-divider"></div>
+            <div class="rf-body">
+              <div class="rf-row">
+                <div class="rf-group">
+                  <label>Nombre</label>
+                  <input type="text" placeholder="Tu nombre completo">
+                </div>
+                <div class="rf-group">
+                  <label>Teléfono</label>
+                  <input type="tel" placeholder="+52 55 0000 0000">
+                </div>
+              </div>
+              <div class="rf-group">
+                <label>Servicio</label>
+                <select>
+                  <option value="">Selecciona un servicio</option>
+                  <option>Corte Signature — $850</option>
+                  <option>Barba Ritual — $550</option>
+                  <option>Hot Towel Shave — $650</option>
+                  <option>Tratamientos Capilares — desde $1,200</option>
+                  <option>The Legacy Experience — $1,600</option>
+                </select>
+              </div>
+              <div class="rf-row">
+                <div class="rf-group">
+                  <label>Maestro preferido</label>
+                  <select>
+                    <option value="">Sin preferencia</option>
+                    <option>Alessandro De la Cruz</option>
+                    <option>Rodrigo Villanueva</option>
+                    <option>Daniel Morales</option>
+                  </select>
+                </div>
+                <div class="rf-group">
+                  <label>Fecha deseada</label>
+                  <input type="date">
+                </div>
+              </div>
+              <button type="submit" class="rf-submit">
+                <span class="rfs-text">Confirmar solicitud</span>
+                <span class="rfs-arrow">→</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="fb-the">The</span>
+        <span class="fb-main">Legacy</span>
+      </div>
+      <div class="footer-center">
+        <a href="#servicios">Servicios</a>
+        <a href="#maestros">Los Maestros</a>
+        <a href="#filosofia">Filosofía</a>
+        <a href="#reservar">Reservar</a>
+      </div>
+      <div class="footer-right">
+        © 2026 The Legacy · Arte del Caballero · CDMX
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
